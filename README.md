@@ -244,47 +244,9 @@ The Streamlit interface provides:
 
 ---
 
-## Citation
-
-If you use this code or methodology in your research, please cite the original manuscript:
-
-```bibtex
-@article{pdmci2024,
-  title={Integrating ROI-Level Structural Biomarkers with Feature-Enhanced Neural Models for PD Cognitive Classification},
-  author={[Author Names]},
-  journal={[Journal Name]},
-  year={2024},
-  volume={[Volume]},
-  number={[Number]},
-  pages={[Pages]},
-  doi={[DOI]},
-  url={[URL]}
-}
-```
-
-**Note**: Replace placeholders `[Author Names]`, `[Journal Name]`, etc. with actual publication details once the manuscript is published.
-
----
-
-## Acknowledgments
-
-- **Data Source**: Parkinson's Progression Markers Initiative (PPMI)
-- **Atlas**: Automated Anatomical Labeling (AAL) 90-region parcellation
-- **Framework**: Built with PyTorch and Streamlit
-
----
-
-## Contact & Support
-
-For questions, bug reports, or collaboration inquiries, please contact the authors or open an issue in this repository.
-
----
-
 ## Disclaimer
 
 This software is provided "as is" for academic research purposes. The authors make no warranties regarding the accuracy, completeness, or suitability of this software for any purpose. Users are responsible for ensuring compliance with data usage agreements and ethical guidelines when working with clinical data.
 
----
 
-**Last Updated**: 2024
 
